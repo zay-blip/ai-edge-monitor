@@ -1,0 +1,972 @@
+{
+  "site": "AI Edge Monitor",
+  "generated": "2026-12-19 (ET)",
+  "editions": [
+    {
+      "id": "2026-12-15_17",
+      "title": "Dec 15–17, 2026",
+      "window": "Dec 15–17, 2026 (ET)",
+      "releases": [
+        {
+          "name": "Google DeepMind — Gemini Decision 2",
+          "date": "Dec 15, 2026",
+          "category": "Model",
+          "specs": "Decision model that scores text, image, audio, video and PDF inputs instead of generating text. Google says it is frontier on the Artificial Analysis Decision Index (up 13 points), latency 120–170 ms. $0.10 per 1M input tokens, $0 output tokens. Parameter count not disclosed.",
+          "channel": "Google blog; Hacker News",
+          "links": [
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50911482"
+            }
+          ]
+        },
+        {
+          "name": "Google DeepMind — Lyria 4 (music)",
+          "date": "Dec 15, 2026",
+          "category": "Model",
+          "specs": "Music model that builds songs around your own recordings, rewrites sections and swaps stems; plans tracks from 45 seconds to five minutes. In Flow Music, AI Studio, Gemini API, Gemini app (AI Ultra early preview) and YouTube Dream Track. Parameter count and per-use price not published.",
+          "channel": "Google blog; Hacker News",
+          "links": [
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50908817"
+            }
+          ]
+        },
+        {
+          "name": "Sakana AI — Sakana Code + Fugu Max v2",
+          "date": "Dec 15, 2026",
+          "category": "Tool",
+          "specs": "Open-source coding agent (macOS app, macOS/Linux CLI; core and CLI Apache 2.0) with orchestration model Fugu Max v2 as default. Fugu Max v2 API: $1.00 input / $4.50 output / $0.10 cached per 1M tokens. Parameter count not disclosed.",
+          "channel": "Sakana AI blog",
+          "links": [
+            {
+              "label": "Sakana blog",
+              "url": "https://sakana.ai/sakana-code-release/"
+            }
+          ]
+        },
+        {
+          "name": "Perplexity — Hydra 1 Flash",
+          "date": "Dec 16, 2026 (X, 12:10 PM ET; HF repo created Dec 15, 4:06 PM ET)",
+          "category": "Model",
+          "specs": "321B-parameter MoE (8 of 288 experts active per token), post-trained from GLM-5.3-Flash with RL only. MIT license, merged FP8-GPTQ weights. ~212B training tokens, 12,000 sandboxes, 1,000 GB300 GPUs. WANDR 65.5% (1 agent) → 80.6% (4 agents). #1 open-weight on Legal Research Bench v2 (55.77% at $0.09/task).",
+          "channel": "X, Perplexity blog, Hugging Face",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/perplexity_ai/status/2133248476440117552"
+            },
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+            },
+            {
+              "label": "Perplexity blog",
+              "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+            }
+          ]
+        },
+        {
+          "name": "Perplexity — Guardian 1 Decider",
+          "date": "Dec 16, 2026 (2:38 PM ET)",
+          "category": "Model",
+          "specs": "Security-detection decision model returning probabilities, no text generation. $0.02 per 1M input tokens; 0.923 AUPRC on SecDetect. MarkTechPost: backbone linked to Qwen4-35B-A3B (35B total, 3B active), 262K context; API and OpenRouter only, no weights found.",
+          "channel": "X, Perplexity docs, press",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/perplexity_ai/status/2133285745096085539"
+            },
+            {
+              "label": "Perplexity docs",
+              "url": "https://docs.perplexity.ai/docs/decisions/guardian"
+            },
+            {
+              "label": "MarkTechPost",
+              "url": "https://www.marktechpost.com/2026/12/16/perplexity-guardian-1-decider-security-detection-model/"
+            }
+          ]
+        },
+        {
+          "name": "Google DeepMind — Gemini Live 1 & Gemini Live Duplex 1",
+          "date": "Dec 16, 2026 (~3:02 PM ET)",
+          "category": "Model",
+          "specs": "Real-time audio/video conversation models; Duplex 1 is Google's first full-duplex model (sees, listens and talks at once). Implicit context caching with 95% discount on cached input. Parameter count and list price not shown. AI Studio, Live Interactions API; Live 1 in Gemini app mobile.",
+          "channel": "Google blog, X",
+          "links": [
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+            },
+            {
+              "label": "X post",
+              "url": "https://x.com/GoogleDeepMind/status/2133291643482599751"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50925298"
+            }
+          ]
+        },
+        {
+          "name": "Google DeepMind — Gemini Titanium (cyber defense)",
+          "date": "Dec 16, 2026",
+          "category": "Model",
+          "specs": "Frontier cybersecurity model for vetted partners via new Fairwind Beacon tier. $6 per 1M input / $30 per 1M output tokens. Parameter count not disclosed.",
+          "channel": "Google blog, TechCrunch, Hacker News",
+          "links": [
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50921547"
+            }
+          ]
+        },
+        {
+          "name": "Cohere — Parse 5.1",
+          "date": "Dec 16, 2026 (4:01 PM ET)",
+          "category": "Model",
+          "specs": "Document parsing model, $1.00 per 1,000 pages, nearly 4x throughput vs Parse 5.0, 9 → 80 languages. Cohere says top dedicated parser across 12 benchmarks. Parameter count not disclosed.",
+          "channel": "Cohere blog, X",
+          "links": [
+            {
+              "label": "Cohere blog",
+              "url": "https://cohere.com/blog/parse-5-1"
+            },
+            {
+              "label": "X post",
+              "url": "https://x.com/cohere/status/2133306489943281975"
+            }
+          ]
+        },
+        {
+          "name": "Physical Intelligence — π1 (robot foundation model)",
+          "date": "Dec 16, 2026",
+          "category": "Model",
+          "specs": "Action-native multimodal pre-training; 8B-parameter understanding backbone. Physical task horizon just under 7 minutes vs 39 seconds for π0.7. Weight availability not stated on the blog.",
+          "channel": "Physical Intelligence blog",
+          "links": [
+            {
+              "label": "PI blog",
+              "url": "https://www.pi.website/blog/pi1"
+            },
+            {
+              "label": "Humanoids Daily",
+              "url": "https://www.humanoidsdaily.com/news/physical-intelligence-pi1-physical-task-horizon"
+            }
+          ]
+        },
+        {
+          "name": "Replit acquires Cline",
+          "date": "Dec 16, 2026",
+          "category": "Business",
+          "specs": "Replit's largest acquisition to date; Cline has 15M+ downloads; entire Cline team joins. Cline stays open source under Apache 2.0. Deal terms not disclosed.",
+          "channel": "Replit press release, Cline announcement",
+          "links": [
+            {
+              "label": "Replit",
+              "url": "https://replit.com/news/replit-acquires-cline"
+            },
+            {
+              "label": "Cline",
+              "url": "https://cline.bot/announcement"
+            }
+          ]
+        },
+        {
+          "name": "Meta — Muse Video 2 & Muse Image 2",
+          "date": "Dec 16, 2026 (5:08 PM ET)",
+          "category": "Model",
+          "specs": "Video 2: multi-shot generation, extension, video-to-video editing with native audio, up to 30 seconds. API: $0.08/second (Video 2), $0.01/image (Image 2). Parameter counts not disclosed. Rolling out in Muse and API.",
+          "channel": "X, Meta AI research blog",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/AIatMeta/status/2133323393197887676"
+            },
+            {
+              "label": "Meta AI blog",
+              "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+            }
+          ]
+        },
+        {
+          "name": "Meta — Muse Ember 1.1",
+          "date": "Dec 16, 2026 (per Hacker News post, 3:31 PM ET; official page undated)",
+          "category": "Model",
+          "specs": "Meta's smallest multimodal model for high-volume agent work; text, image, audio, video; 1M context. $0.07 input / $0.35 output / $0.002 cached input per 1M tokens. Parameter count not disclosed.",
+          "channel": "Meta developer page, Hacker News",
+          "links": [
+            {
+              "label": "Meta dev page",
+              "url": "https://dev.meta.ai/models/muse-ember"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50925648"
+            }
+          ]
+        },
+        {
+          "name": "Mistral — Mistral 5 Nano & Flash (\"NemoChonk\"), preview",
+          "date": "Dec 17, 2026 (10:27 AM ET; HF repos created Dec 16)",
+          "category": "Model",
+          "specs": "MoE models built with NVIDIA (Nemotron Coalition). Nano 95B total / 7B active, runs on a single Hopper GPU. Flash 422.1B total / 24.1B active, 1M context, 256K max output, 40.4 on AA Intelligence Index. API: Flash $0.21 / $0.025 cached / $0.60; Nano $0.105 / $0.0125 / $0.30 per 1M tokens. Mistral Ecosystem Open-Weight 5 license (modified MIT). Announced on X with magnet links only.",
+          "channel": "X, Mistral news page, docs, Hugging Face, Hacker News",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/MistralAI/status/2133584867233268201"
+            },
+            {
+              "label": "Mistral news",
+              "url": "https://mistral.ai/news/mistral-5/"
+            },
+            {
+              "label": "Mistral docs (Flash)",
+              "url": "https://docs.mistral.ai/models/mistral-5-flash"
+            },
+            {
+              "label": "HF Nano",
+              "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+            },
+            {
+              "label": "HF Flash",
+              "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50940325"
+            }
+          ]
+        },
+        {
+          "name": "Anthropic — Claude Conjectures",
+          "date": "Dec 17, 2026 (12:21 PM ET)",
+          "category": "Research",
+          "specs": "Open catalog of several hundred candidate biology discoveries made by Claude agent teams, plus up to $100M in grants (eligible academic/nonprofit researchers: $120K grants + $100K Claude credits). Anthropic says conjectures are not experiment-confirmed.",
+          "channel": "X, Anthropic site, Hacker News",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/AnthropicAI/status/2133613460378243115"
+            },
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/conjectures"
+            },
+            {
+              "label": "Catalog",
+              "url": "https://conjectures.claude.com/"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50938868"
+            }
+          ]
+        },
+        {
+          "name": "Google — EmbeddingGemma for Biomedicine",
+          "date": "Dec 17, 2026 (12:00 PM ET)",
+          "category": "Model",
+          "specs": "Open model built on EmbeddingGemma 2 (Gemma 4); maps medical images, clinical text and single-cell profiles into one 768-d space; 8,192-token context. 270M active (text) / 440M (text+vision) inside a 740M checkpoint. Weights on Hugging Face, Kaggle, Gemini platform.",
+          "channel": "X, Google developer docs",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/GoogleDeepMind/status/2133608262620561906"
+            },
+            {
+              "label": "Google dev docs",
+              "url": "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed"
+            }
+          ]
+        }
+      ],
+      "tools": [
+        {
+          "name": "OpenCode 2.6 — desktop app rewritten in Rust, drops Electron",
+          "date": "Dec 17, 2026",
+          "links": [
+            {
+              "label": "Changelog",
+              "url": "https://opencode.ai/changelog/v2.6.0"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50936753"
+            }
+          ]
+        },
+        {
+          "name": "Opensky — open-source alternative to OpenAI Skydive",
+          "date": "Dec 16, 2026 (HN)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/saadkamal/opensky"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50920909"
+            }
+          ]
+        },
+        {
+          "name": "DeskDive — 16 MB Rust open-source Skydive alternative",
+          "date": "Dec 15, 2026 (HN)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/lymvista/DeskDive"
+            }
+          ]
+        },
+        {
+          "name": "Perplexity — Browser in the Agent API",
+          "date": "Dec 15, 2026 (HN)",
+          "links": [
+            {
+              "label": "Perplexity blog",
+              "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50905922"
+            }
+          ]
+        },
+        {
+          "name": "Voyage AI — Way faster lossless compression with LLMs",
+          "date": "Dec 15, 2026",
+          "links": [
+            {
+              "label": "Voyage blog",
+              "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+            }
+          ]
+        },
+        {
+          "name": "HarnessKG — Evolving Hypergraph Memory for LLM Context Engineering (paper)",
+          "date": "Dec 15, 2026 (HN)",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.19018"
+            }
+          ]
+        }
+      ],
+      "pulse": [
+        {
+          "name": "r/LocalLLaMA: DeepSeek-V4.1-Flash-1214 release thread (seen via Redlib mirror)",
+          "links": [
+            {
+              "label": "Redlib mirror",
+              "url": "https://redlib.lorscapa.com/r/LocalLLaMA/comments/1ykl0uz/deepseekv41flash1214_have_been_released/"
+            }
+          ]
+        },
+        {
+          "name": "r/LocalLLaMA: Mistral 5 Nano running on a 128 GB Mac with llama.cpp",
+          "links": [
+            {
+              "label": "Reddit",
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ync9us/mistral_5_nano_nemochonk_95b_running_on_a_128_gb/"
+            }
+          ]
+        },
+        {
+          "name": "r/LocalLLaMA: Perplexity Hydra 1 Flash on Hugging Face",
+          "links": [
+            {
+              "label": "Reddit",
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ymtvka/perplexityaihydra1flash_hugging_face/"
+            }
+          ]
+        },
+        {
+          "name": "HN: Opus 5.5 safeguards trigger when asking about Huawei GPU and local models (562 pts)",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50933107"
+            }
+          ]
+        },
+        {
+          "name": "HN: I don't want your goddamn Claude output (1,737 pts)",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50927814"
+            }
+          ]
+        },
+        {
+          "name": "HN: We call upon Congress to protect open source and open-weight A.I. (1,214 pts)",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50913048"
+            }
+          ]
+        },
+        {
+          "name": "HN: Safe AI bill would make frontier open weight models infeasible",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50929977"
+            }
+          ]
+        }
+      ],
+      "notes": "Reddit direct access was refused (403); Reddit items come from search results and mirrors."
+    },
+    {
+      "id": "2026-12-18_19",
+      "title": "Dec 18–19, 2026",
+      "window": "Dec 18–19, 2026 (ET), swept Saturday Dec 19 morning",
+      "releases": [
+        {
+          "name": "Google DeepMind — Gemini Helium",
+          "date": "Dec 18, 2026",
+          "category": "Model",
+          "specs": "Fast model for high-volume workloads, parallel subagents and everyday tasks. $1.50 per 1M input / $7.50 per 1M output tokens, 1M-token context. Uses 40%+ fewer output tokens than Gemini Hydrogen; 55 on Artificial Analysis Intelligence Index v5.1 (xhigh), up from 50 for Hydrogen. Rolling out in Gemini API, AI Studio, Antigravity, Gemini for business, Gemini app and Search (AI Pro & Ultra). Parameter count not disclosed.",
+          "channel": "Google blog, X (Logan Kilpatrick), Hacker News",
+          "links": [
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            },
+            {
+              "label": "X: Logan Kilpatrick",
+              "url": "https://x.com/OfficialLoganK/status/2133964274292982215"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50953587"
+            },
+            {
+              "label": "X: Perplexity adds Helium",
+              "url": "https://x.com/perplexity_ai/status/2134086822766759970"
+            }
+          ]
+        },
+        {
+          "name": "OpenAI — GPT-Live-1.2 with full-duplex video",
+          "date": "Dec 18, 2026",
+          "category": "Model",
+          "specs": "Voice model that listens, speaks and sees at once (live video + screen sharing on iOS/Android). Default voice for Plus, Pro, Business, Enterprise in ChatGPT; powers voice in Codex and calls with your Dot. GPT-Live-1.2 Quip is default for Free and Go. Pricing and parameter count not disclosed on the page.",
+          "channel": "OpenAI blog, OpenAI Devs on X, Hacker News",
+          "links": [
+            {
+              "label": "OpenAI blog",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            },
+            {
+              "label": "X: OpenAI Devs",
+              "url": "https://x.com/OpenAIDevs/status/2133961310098583746"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50953208"
+            }
+          ]
+        },
+        {
+          "name": "Meta — Muse Glimmer 1.5 (30B open weights)",
+          "date": "Dec 18, 2026 (~4:16 PM ET)",
+          "category": "Model",
+          "specs": "30B dense multimodal model (HF safetensors total 29.8B), same architecture as Glimmer 1.0, retrained for agentic and coding work. Apache 2.0. Runs locally on a Mac/PC with a single consumer GPU; full precision plus two quantized variants and DFlash-2 drafters; open-source muse-inference package; llama.cpp, ExecuTorch, vLLM, SGLang. Artificial Analysis (via Meta repost): 31 on Intelligence Index v5.1.",
+          "channel": "Meta AI research blog, X, Hugging Face, Hacker News",
+          "links": [
+            {
+              "label": "Meta AI blog",
+              "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+            },
+            {
+              "label": "X post",
+              "url": "https://x.com/AIatMeta/status/2134035004175028414"
+            },
+            {
+              "label": "Hugging Face",
+              "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50957517"
+            }
+          ]
+        },
+        {
+          "name": "OpenAI — Skydive (computer use) comes to Windows",
+          "date": "Dec 18, 2026 (~4:34 PM ET)",
+          "category": "Product",
+          "specs": "Skydive support in the ChatGPT desktop app for Windows. A ChatGPT repost mentions a holiday treat for Plus and Business Standard users (details not captured).",
+          "channel": "OpenAI Devs and OpenAI on X",
+          "links": [
+            {
+              "label": "X: OpenAI Devs",
+              "url": "https://x.com/OpenAIDevs/status/2134039628982423836"
+            },
+            {
+              "label": "X: OpenAI repost of ChatGPT",
+              "url": "https://x.com/OpenAI/status/2134029949530935572"
+            }
+          ]
+        },
+        {
+          "name": "OpenAI — Dot keyboard shortcut on Mac",
+          "date": "Dec 18, 2026 (~5:10 PM ET)",
+          "category": "Product",
+          "specs": "\"Your Dot is always a ⌘ + . away, no matter where you are on your Mac.\"",
+          "channel": "OpenAI Devs on X",
+          "links": [
+            {
+              "label": "X: OpenAI Devs",
+              "url": "https://x.com/OpenAIDevs/status/2134048809529614495"
+            }
+          ]
+        },
+        {
+          "name": "Anthropic — Expanding safeguards on AI research",
+          "date": "Dec 18, 2026",
+          "category": "Policy",
+          "specs": "Starting with its next Opus model, Anthropic will block research on LLM pretraining. Says it changed training of public models since Claude Fable 5.2 to slow improvement at LLM R&D, aiming to keep models from advancing substantially beyond Opus 5.5 in this area. Blocks will be visible; users can continue on an earlier Claude model.",
+          "channel": "Anthropic news page, Hacker News",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50960304"
+            }
+          ]
+        },
+        {
+          "name": "Anthropic — FlashProve update (provable inference)",
+          "date": "Published Dec 17, 2026; posted on X Dec 18 (~12:59 PM ET)",
+          "category": "Research",
+          "specs": "Update to the open-source prototype that lets a provider cryptographically prove it ran the model it committed to. Anthropic: up to 30x more efficient, can prove safeguards were applied, can keep model architecture private.",
+          "channel": "Anthropic research page, X",
+          "links": [
+            {
+              "label": "Anthropic research",
+              "url": "https://anthropic.com/research/progress-on-flashprove"
+            },
+            {
+              "label": "X post",
+              "url": "https://x.com/AnthropicAI/status/2133985631860846733"
+            }
+          ]
+        },
+        {
+          "name": "OpenAI + Etched — models build and optimize a kernel for new chip hardware",
+          "date": "Dec 18, 2026 (~5:30 PM ET)",
+          "category": "Research",
+          "specs": "OpenAI says its models built a Kimi-K3 MLA kernel from scratch and optimized it to 97% of its estimated performance ceiling in 28 hours on Etched's custom chip architecture, which was outside training data.",
+          "channel": "OpenAI on X",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/OpenAI/status/2134053666172940345"
+            }
+          ]
+        },
+        {
+          "name": "NVIDIA research — Causal PDD (real-time video generation)",
+          "date": "Dec 18, 2026 (~3:28 PM ET)",
+          "category": "Research",
+          "specs": "Uses two teachers and four steps per chunk; cuts peak memory by 72% for 30-second videos vs a full KV cache; NVIDIA says #1 among open-source world models on WBench navigation.",
+          "channel": "NVIDIA AI on X",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/NVIDIAAI/status/2134023139621568850"
+            }
+          ]
+        },
+        {
+          "name": "Perplexity — 12 pre-built engineering Teammates",
+          "date": "Dec 18, 2026 (~5:03 PM ET)",
+          "category": "Tool",
+          "specs": "Engineering Teammates across GitHub, GitLab, Linear, Jira, Datadog, Sentry, Grafana and more: review PRs, fix broken builds, triage production alerts.",
+          "channel": "Perplexity on X",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/perplexity_ai/status/2134046962764984418"
+            },
+            {
+              "label": "Perplexity engineering",
+              "url": "https://www.perplexity.ai/explore/engineering"
+            }
+          ]
+        }
+      ],
+      "tools": [
+        {
+          "name": "Divemakeup — open-source ~30 MB Go alternative to OpenAI Skydive",
+          "date": "Dec 18, 2026 (HN)",
+          "links": [
+            {
+              "label": "GitHub",
+              "url": "https://github.com/web-casa/divemakeup"
+            },
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50947359"
+            }
+          ]
+        },
+        {
+          "name": "FlashProve update — cryptographic proof of which model served a reply",
+          "date": "Dec 17–18, 2026",
+          "links": [
+            {
+              "label": "Anthropic research",
+              "url": "https://anthropic.com/research/progress-on-flashprove"
+            }
+          ]
+        },
+        {
+          "name": "Perplexity engineering Teammates (12 pre-built)",
+          "date": "Dec 18, 2026",
+          "links": [
+            {
+              "label": "X post",
+              "url": "https://x.com/perplexity_ai/status/2134046962764984418"
+            }
+          ]
+        },
+        {
+          "name": "HF Daily Papers Dec 18: AASIST4 speech deepfake detection study (348 upvotes)",
+          "date": "Dec 18, 2026",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.23279"
+            }
+          ]
+        },
+        {
+          "name": "HF Daily Papers Dec 18: ESPA — efficient, secure personal assistant with trillion-parameter models on consumer devices",
+          "date": "Dec 18, 2026",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.29160"
+            }
+          ]
+        },
+        {
+          "name": "HF Daily Papers Dec 18: Recurva — explicit recursive self-improvement via nested loops",
+          "date": "Dec 18, 2026",
+          "links": [
+            {
+              "label": "arXiv",
+              "url": "https://arxiv.org/abs/2612.29132"
+            }
+          ]
+        }
+      ],
+      "pulse": [
+        {
+          "name": "r/LocalLLaMA: Muse Glimmer 1.5 vs. Qwen4 35B A3B – Test",
+          "links": [
+            {
+              "label": "Reddit",
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yofvxk/muse_glimmer_15_vs_qwen4_35b_a3b_test/"
+            }
+          ]
+        },
+        {
+          "name": "r/LocalLLaMA: llama.cpp PR adding Glimmer 1.5 vision and video support",
+          "links": [
+            {
+              "label": "Reddit",
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yo6rcc/museglimmer_support_glimmer_15_vision_and_video/"
+            }
+          ]
+        },
+        {
+          "name": "r/LocalLLM: Muse Glimmer 1.5 vs Qwen4 — which makes more sense on a 24GB GPU?",
+          "links": [
+            {
+              "label": "Reddit",
+              "url": "https://www.reddit.com/r/LocalLLM/comments/1yo8ude/muse_glimmer_15_vs_qwen4_which_makes_more_sense/"
+            }
+          ]
+        },
+        {
+          "name": "HN: Anthropic expanding safeguards on AI research (571 pts)",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50960304"
+            }
+          ]
+        },
+        {
+          "name": "HN: Gemini Helium (731 pts)",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50953587"
+            }
+          ]
+        },
+        {
+          "name": "HN: Muse Glimmer 1.5 (595 pts)",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50957517"
+            }
+          ]
+        },
+        {
+          "name": "HN: I resigned from Google today. I ran the AI interpretability team for 3 years (Neel Nanda)",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50956920"
+            }
+          ]
+        },
+        {
+          "name": "HN: Lies, damned lies, and AI benchmarks",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50948647"
+            }
+          ]
+        },
+        {
+          "name": "HN: Ask HN — How can one help improve open models?",
+          "links": [
+            {
+              "label": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50960937"
+            }
+          ]
+        }
+      ],
+      "notes": "Reddit items come from web search results. Saturday Dec 19 itself was quiet for major lab launches as of the sweep."
+    }
+  ],
+  "projects": [
+    {
+      "project": "Dot (ChatGPT's agent)",
+      "flags": [
+        {
+          "type": "Update",
+          "text": "Dec 18: GPT-Live-1.2 now powers voice in Codex and calls with your Dot; default voice for Plus, Pro, Business, Enterprise.",
+          "links": [
+            {
+              "label": "OpenAI blog",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            }
+          ]
+        },
+        {
+          "type": "Update",
+          "text": "Dec 18: OpenAI Devs says Dot on Mac can be summoned with ⌘ + . from anywhere.",
+          "links": [
+            {
+              "label": "X",
+              "url": "https://x.com/OpenAIDevs/status/2134048809529614495"
+            }
+          ]
+        },
+        {
+          "type": "Watch",
+          "text": "Dec 18: Skydive computer use reached Windows; compare Dot's desktop abilities against it.",
+          "links": [
+            {
+              "label": "X",
+              "url": "https://x.com/OpenAIDevs/status/2134039628982423836"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "project": "Muse (Zay's Muse tool / Meta Muse releases)",
+      "flags": [
+        {
+          "type": "Update",
+          "text": "Dec 18: Meta released Muse Glimmer 1.5, a 30B open-weights (Apache 2.0) local agentic/coding model that runs on a single consumer GPU. Candidate local model if Zay's Muse setup can call local models.",
+          "links": [
+            {
+              "label": "Meta AI blog",
+              "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+            },
+            {
+              "label": "HF",
+              "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+            }
+          ]
+        },
+        {
+          "type": "Update",
+          "text": "Dec 16: Meta launched Muse Video 2 and Muse Image 2 (API $0.08/sec video, $0.01/image).",
+          "links": [
+            {
+              "label": "Meta AI blog",
+              "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+            }
+          ]
+        },
+        {
+          "type": "Update",
+          "text": "Dec 16: Muse Ember 1.1, Meta's smallest multimodal model for high-volume agent work ($0.07/$0.35 per 1M tokens).",
+          "links": [
+            {
+              "label": "Meta dev page",
+              "url": "https://dev.meta.ai/models/muse-ember"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "project": "Gemini with notebooks (Gemini & NotebookLM)",
+      "flags": [
+        {
+          "type": "Update",
+          "text": "Dec 18: Gemini Helium launched ($1.50/$7.50 per 1M tokens, 1M context), rolling out in the Gemini app, API, AI Studio and Antigravity.",
+          "links": [
+            {
+              "label": "Google blog",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            }
+          ]
+        },
+        {
+          "type": "Update",
+          "text": "Dec 16: NotebookLM (now Gemini Notebook) added Immersive Audio Overviews in beta (music, sound effects, multiple speakers/accents), per the NotebookLM changelog tracker.",
+          "links": [
+            {
+              "label": "NotebookLM changelog",
+              "url": "https://www.notebooktools.com/blog/notebooklm-updates"
+            }
+          ]
+        },
+        {
+          "type": "Update",
+          "text": "Dec 16: Gemini Live 1 / Live Duplex 1 for real-time voice; Dec 17: EmbeddingGemma for Biomedicine open model.",
+          "links": [
+            {
+              "label": "Gemini Live",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+            },
+            {
+              "label": "EmbeddingGemma biomed",
+              "url": "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "project": "AI Machine Room Console (rowdyriver.wtf)",
+      "flags": [
+        {
+          "type": "Opportunity",
+          "text": "Fresh local/open models to feature or demo: Meta Muse Glimmer 1.5 30B (Dec 18), Mistral 5 Nano/Flash (Dec 17), Perplexity Hydra 1 Flash (Dec 16), Loyal 6GB.",
+          "links": [
+            {
+              "label": "Glimmer HF",
+              "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+            },
+            {
+              "label": "Mistral 5",
+              "url": "https://mistral.ai/news/mistral-5/"
+            }
+          ]
+        },
+        {
+          "type": "Watch",
+          "text": "Reddit local-model threads compare Glimmer 1.5 with Qwen4 35B A3B — useful signal for which models players/users care about.",
+          "links": [
+            {
+              "label": "Reddit",
+              "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yofvxk/muse_glimmer_15_vs_qwen4_35b_a3b_test/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "project": "MyFLWater.WTF (Florida water & AI data centers)",
+      "flags": [
+        {
+          "type": "Watch",
+          "text": "No Florida water or data-center-water item surfaced in the Dec 15–19 sweep. Adjacent: NVIDIA's Dec 17 post on designing AI factories with virtual twins (infrastructure planning, not water).",
+          "links": [
+            {
+              "label": "X: NVIDIA",
+              "url": "https://x.com/nvidia/status/2133562869837148592"
+            }
+          ]
+        },
+        {
+          "type": "Watch",
+          "text": "Policy backdrop: open-weight regulation debate (SAFE AI bill) and Google's $1B FTC settlement on Dec 16 — context for AI industry scrutiny, not water-specific.",
+          "links": [
+            {
+              "label": "HN SAFE AI bill",
+              "url": "https://news.ycombinator.com/item?id=50929977"
+            },
+            {
+              "label": "HN FTC settlement",
+              "url": "https://news.ycombinator.com/item?id=50921426"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "project": "myamerica-barn (Obsidian vault synced to GitHub)",
+      "flags": [
+        {
+          "type": "Opportunity",
+          "text": "Each AI Edge edition can be exported as a dated markdown note for filing in the Barn. Nothing was written to the Barn or any repo other than the proposed ai-edge-monitor site.",
+          "links": []
+        },
+        {
+          "type": "Watch",
+          "text": "Dec 18: Anthropic says that starting with its next Opus model it will block LLM-pretraining research in Claude — relevant only if Barn workflows rely on Claude for model-training research.",
+          "links": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
